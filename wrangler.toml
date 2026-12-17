@@ -2,7 +2,10 @@ name = "edgetunnel"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
-
+# ...
+[vars]
+ADMIN = "pwd12345"
+# ...
 # ...
 [[kv_namespaces]]
 binding = "KV"
